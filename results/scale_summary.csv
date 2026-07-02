@@ -1,0 +1,10 @@
+method,meanWIS,cov95
+c2_raw,0.3236,0.9582
+ens_raw,0.3298,0.8942
+c2_cal,0.3306,0.8881
+ens_cal,0.339,0.8755
+base_raw,0.3482,0.8432
+small_raw,0.3483,0.8206
+small_cal,0.3581,0.8367
+base_cal,0.36,0.8322
+seasonal_naive,0.6317,0.9294

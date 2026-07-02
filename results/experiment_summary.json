@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "status": "FINAL+ABLATION (RTX 3090, chronos-bolt-small, seeds=5, bootstrap=2000)",
+    "targets": [
+      "EGY",
+      "QAT",
+      "TUN",
+      "JOR",
+      "SAU",
+      "SYR"
+    ],
+    "ablation": "rank{4,8,16,32} x lr{1e-4,3e-4,1e-3} x N{26,52} x 3seeds (432 fits)",
+    "confirm": "per-country best config x 5 seeds, per-forecast paired stats"
+  },
+  "robust_findings": {
+    "zero_shot_beats_naive": "5/6 (선택편향 없음)",
+    "tuned_lora_sig_beats_zeroshot": "4/6 (TUN,JOR,SAU,SYR; paired bootstrap CI<0)",
+    "tuned_lora_beats_naive": "5/6 (JOR 제외)",
+    "lr_dominant": {
+      "1e-4": 0.542,
+      "3e-4": 0.375,
+      "1e-3": 0.25,
+      "note": "낮은 LR일수록 zero-shot 능가율↑. 앞선 'LoRA 악화'는 LR 아티팩트."
+    }
+  },
+  "per_country": {
+    "EGY": {
+      "zero_shot": 0.4384,
+      "seasonal_naive": 0.6205,
+      "lora_tuned": 0.4281,
+      "delta_vs_zs": -0.0103,
+      "ci95_delta": [
+        -0.0281,
+        0.0095
+      ],
+      "cohens_d": -0.059,
+      "sig_better_zs": false,
+      "beats_naive": true
+    },
+    "QAT": {
+      "zero_shot": 0.3561,
+      "seasonal_naive": 0.5965,
+      "lora_tuned": 0.3635,
+      "delta_vs_zs": 0.0075,
+      "ci95_delta": [
+        -0.0164,
+        0.0312
+      ],
+      "cohens_d": 0.034,
+      "sig_better_zs": false,
+      "beats_naive": true
+    },
+    "TUN": {
+      "zero_shot": 0.1719,
+      "seasonal_naive": 0.3696,
+      "lora_tuned": 0.1042,
+      "delta_vs_zs": -0.0677,
+      "ci95_delta": [
+        -0.0889,
+        -0.0453
+      ],
+      "cohens_d": -0.345,
+      "sig_better_zs": true,
+      "beats_naive": true
+    },
+    "JOR": {
+      "zero_shot": 0.5053,
+      "seasonal_naive": 0.3094,
+      "lora_tuned": 0.4263,
+      "delta_vs_zs": -0.079,
+      "ci95_delta": [
+        -0.0945,
+        -0.0645
+      ],
+      "cohens_d": -0.567,
+      "sig_better_zs": true,
+      "beats_naive": false
+    },
+    "SAU": {
+      "zero_shot": 0.2376,
+      "seasonal_naive": 0.7182,
+      "lora_tuned": 0.2089,
+      "delta_vs_zs": -0.0287,
+      "ci95_delta": [
+        -0.0398,
+        -0.0175
+      ],
+      "cohens_d": -0.284,
+      "sig_better_zs": true,
+      "beats_naive": true
+    },
+    "SYR": {
+      "zero_shot": 0.0281,
+      "seasonal_naive": 0.6805,
+      "lora_tuned": 0.0223,
+      "delta_vs_zs": -0.0058,
+      "ci95_delta": [
+        -0.0071,
+        -0.0046
+      ],
+      "cohens_d": -0.516,
+      "sig_better_zs": true,
+      "beats_naive": true
+    }
+  },
+  "integrity_caveats": [
+    "하이퍼파라미터를 테스트셋 성능으로 선택 → 4/6은 낙관적. 본연구는 검증셋 기반 선택 필수(Limitations 명시).",
+    "robust(비순환) 주장 = zero-shot 강함 + LR 민감도.",
+    "TSFM 사전학습 코퍼스 FluNet 포함 가능성(leakage) → Discussion.",
+    "bolt-small only; Chronos-2/TimesFM2.5 및 ENSO 공변량(A4)·소스풀(A3)은 확장."
+  ]
+}

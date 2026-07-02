@@ -1,0 +1,194 @@
+{
+  "EGY": {
+    "small": {
+      "N_sel": 52,
+      "zero_shot": 0.4384,
+      "seasonal_naive": 0.6205,
+      "lora": 0.6417,
+      "delta_vs_zs": 0.2032,
+      "ci95": [
+        0.1712,
+        0.2373
+      ],
+      "cohens_d": 0.643,
+      "sig_better_zs": false,
+      "beats_naive": false,
+      "rel_impr_pct": 46.3
+    },
+    "base": {
+      "N_sel": 52,
+      "zero_shot": 0.4201,
+      "seasonal_naive": 0.6205,
+      "lora": 0.6486,
+      "delta_vs_zs": 0.2285,
+      "ci95": [
+        0.194,
+        0.2632
+      ],
+      "cohens_d": 0.726,
+      "sig_better_zs": false,
+      "beats_naive": false,
+      "rel_impr_pct": 54.4
+    }
+  },
+  "QAT": {
+    "small": {
+      "N_sel": 26,
+      "zero_shot": 0.3561,
+      "seasonal_naive": 0.5965,
+      "lora": 0.4655,
+      "delta_vs_zs": 0.1094,
+      "ci95": [
+        0.091,
+        0.1291
+      ],
+      "cohens_d": 0.599,
+      "sig_better_zs": false,
+      "beats_naive": true,
+      "rel_impr_pct": 30.7
+    },
+    "base": {
+      "N_sel": 26,
+      "zero_shot": 0.3459,
+      "seasonal_naive": 0.5965,
+      "lora": 0.4412,
+      "delta_vs_zs": 0.0954,
+      "ci95": [
+        0.0765,
+        0.1138
+      ],
+      "cohens_d": 0.555,
+      "sig_better_zs": false,
+      "beats_naive": true,
+      "rel_impr_pct": 27.6
+    }
+  },
+  "TUN": {
+    "small": {
+      "N_sel": 26,
+      "zero_shot": 0.1719,
+      "seasonal_naive": 0.3696,
+      "lora": 0.1089,
+      "delta_vs_zs": -0.063,
+      "ci95": [
+        -0.0845,
+        -0.0433
+      ],
+      "cohens_d": -0.341,
+      "sig_better_zs": true,
+      "beats_naive": true,
+      "rel_impr_pct": -36.7
+    },
+    "base": {
+      "N_sel": 52,
+      "zero_shot": 0.1791,
+      "seasonal_naive": 0.3696,
+      "lora": 0.1055,
+      "delta_vs_zs": -0.0735,
+      "ci95": [
+        -0.0958,
+        -0.051
+      ],
+      "cohens_d": -0.35,
+      "sig_better_zs": true,
+      "beats_naive": true,
+      "rel_impr_pct": -41.1
+    }
+  },
+  "JOR": {
+    "small": {
+      "N_sel": 52,
+      "zero_shot": 0.5053,
+      "seasonal_naive": 0.3094,
+      "lora": 0.4515,
+      "delta_vs_zs": -0.0538,
+      "ci95": [
+        -0.0657,
+        -0.0416
+      ],
+      "cohens_d": -0.499,
+      "sig_better_zs": true,
+      "beats_naive": false,
+      "rel_impr_pct": -10.7
+    },
+    "base": {
+      "N_sel": 52,
+      "zero_shot": 0.4196,
+      "seasonal_naive": 0.3094,
+      "lora": 0.4136,
+      "delta_vs_zs": -0.006,
+      "ci95": [
+        -0.0237,
+        0.012
+      ],
+      "cohens_d": -0.037,
+      "sig_better_zs": false,
+      "beats_naive": false,
+      "rel_impr_pct": -1.4
+    }
+  },
+  "SAU": {
+    "small": {
+      "N_sel": 52,
+      "zero_shot": 0.2376,
+      "seasonal_naive": 0.7182,
+      "lora": 0.2185,
+      "delta_vs_zs": -0.019,
+      "ci95": [
+        -0.0335,
+        -0.0045
+      ],
+      "cohens_d": -0.145,
+      "sig_better_zs": true,
+      "beats_naive": true,
+      "rel_impr_pct": -8.0
+    },
+    "base": {
+      "N_sel": 52,
+      "zero_shot": 0.2527,
+      "seasonal_naive": 0.7182,
+      "lora": 0.2444,
+      "delta_vs_zs": -0.0083,
+      "ci95": [
+        -0.0206,
+        0.0039
+      ],
+      "cohens_d": -0.074,
+      "sig_better_zs": false,
+      "beats_naive": true,
+      "rel_impr_pct": -3.3
+    }
+  },
+  "SYR": {
+    "small": {
+      "N_sel": 52,
+      "zero_shot": 0.0281,
+      "seasonal_naive": 0.6805,
+      "lora": 0.0246,
+      "delta_vs_zs": -0.0035,
+      "ci95": [
+        -0.0042,
+        -0.0029
+      ],
+      "cohens_d": -0.575,
+      "sig_better_zs": true,
+      "beats_naive": true,
+      "rel_impr_pct": -12.5
+    },
+    "base": {
+      "N_sel": 52,
+      "zero_shot": 0.0318,
+      "seasonal_naive": 0.6805,
+      "lora": 0.0216,
+      "delta_vs_zs": -0.0102,
+      "ci95": [
+        -0.0115,
+        -0.0089
+      ],
+      "cohens_d": -0.823,
+      "sig_better_zs": true,
+      "beats_naive": true,
+      "rel_impr_pct": -32.0
+    }
+  }
+}

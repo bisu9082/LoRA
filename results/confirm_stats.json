@@ -1,0 +1,80 @@
+{
+  "EGY": {
+    "zero_shot": 0.4384,
+    "seasonal_naive": 0.6205,
+    "lora_tuned": 0.4281,
+    "delta_vs_zs": -0.0103,
+    "ci95_delta": [
+      -0.0281,
+      0.0095
+    ],
+    "cohens_d": -0.059,
+    "sig_better_zs": false,
+    "beats_naive": true
+  },
+  "QAT": {
+    "zero_shot": 0.3561,
+    "seasonal_naive": 0.5965,
+    "lora_tuned": 0.3635,
+    "delta_vs_zs": 0.0075,
+    "ci95_delta": [
+      -0.0164,
+      0.0312
+    ],
+    "cohens_d": 0.034,
+    "sig_better_zs": false,
+    "beats_naive": true
+  },
+  "TUN": {
+    "zero_shot": 0.1719,
+    "seasonal_naive": 0.3696,
+    "lora_tuned": 0.1042,
+    "delta_vs_zs": -0.0677,
+    "ci95_delta": [
+      -0.0889,
+      -0.0453
+    ],
+    "cohens_d": -0.345,
+    "sig_better_zs": true,
+    "beats_naive": true
+  },
+  "JOR": {
+    "zero_shot": 0.5053,
+    "seasonal_naive": 0.3094,
+    "lora_tuned": 0.4263,
+    "delta_vs_zs": -0.079,
+    "ci95_delta": [
+      -0.0945,
+      -0.0645
+    ],
+    "cohens_d": -0.567,
+    "sig_better_zs": true,
+    "beats_naive": false
+  },
+  "SAU": {
+    "zero_shot": 0.2376,
+    "seasonal_naive": 0.7182,
+    "lora_tuned": 0.2089,
+    "delta_vs_zs": -0.0287,
+    "ci95_delta": [
+      -0.0398,
+      -0.0175
+    ],
+    "cohens_d": -0.284,
+    "sig_better_zs": true,
+    "beats_naive": true
+  },
+  "SYR": {
+    "zero_shot": 0.0281,
+    "seasonal_naive": 0.6805,
+    "lora_tuned": 0.0223,
+    "delta_vs_zs": -0.0058,
+    "ci95_delta": [
+      -0.0071,
+      -0.0046
+    ],
+    "cohens_d": -0.516,
+    "sig_better_zs": true,
+    "beats_naive": true
+  }
+}

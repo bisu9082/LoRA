@@ -1,0 +1,290 @@
+{
+  "EGY": {
+    "zero_shot_WIS": 0.4384,
+    "seasonal_naive_WIS": 0.6205,
+    "zs_beats_naive": true,
+    "frontier": {
+      "8": {
+        "lora_WIS": 0.5366,
+        "delta_vs_zs": 0.0982,
+        "ci95": [
+          0.0628,
+          0.1343
+        ],
+        "cohens_d": 0.294,
+        "sig_better_than_zs_and_naive": false
+      },
+      "13": {
+        "lora_WIS": 0.534,
+        "delta_vs_zs": 0.0956,
+        "ci95": [
+          0.0697,
+          0.1229
+        ],
+        "cohens_d": 0.388,
+        "sig_better_than_zs_and_naive": false
+      },
+      "26": {
+        "lora_WIS": 0.6266,
+        "delta_vs_zs": 0.1882,
+        "ci95": [
+          0.1473,
+          0.2275
+        ],
+        "cohens_d": 0.524,
+        "sig_better_than_zs_and_naive": false
+      },
+      "52": {
+        "lora_WIS": 1.0125,
+        "delta_vs_zs": 0.5741,
+        "ci95": [
+          0.5273,
+          0.6214
+        ],
+        "cohens_d": 1.29,
+        "sig_better_than_zs_and_naive": false
+      }
+    },
+    "breakeven_weeks": null
+  },
+  "QAT": {
+    "zero_shot_WIS": 0.3561,
+    "seasonal_naive_WIS": 0.5965,
+    "zs_beats_naive": true,
+    "frontier": {
+      "8": {
+        "lora_WIS": 0.6524,
+        "delta_vs_zs": 0.2963,
+        "ci95": [
+          0.2583,
+          0.3391
+        ],
+        "cohens_d": 0.819,
+        "sig_better_than_zs_and_naive": false
+      },
+      "13": {
+        "lora_WIS": 0.7691,
+        "delta_vs_zs": 0.413,
+        "ci95": [
+          0.3648,
+          0.4651
+        ],
+        "cohens_d": 0.912,
+        "sig_better_than_zs_and_naive": false
+      },
+      "26": {
+        "lora_WIS": 0.6713,
+        "delta_vs_zs": 0.3152,
+        "ci95": [
+          0.2804,
+          0.3522
+        ],
+        "cohens_d": 0.94,
+        "sig_better_than_zs_and_naive": false
+      },
+      "52": {
+        "lora_WIS": 0.5065,
+        "delta_vs_zs": 0.1504,
+        "ci95": [
+          0.1148,
+          0.1831
+        ],
+        "cohens_d": 0.484,
+        "sig_better_than_zs_and_naive": false
+      }
+    },
+    "breakeven_weeks": null
+  },
+  "TUN": {
+    "zero_shot_WIS": 0.1719,
+    "seasonal_naive_WIS": 0.3696,
+    "zs_beats_naive": true,
+    "frontier": {
+      "8": {
+        "lora_WIS": 0.1519,
+        "delta_vs_zs": -0.02,
+        "ci95": [
+          -0.0266,
+          -0.0137
+        ],
+        "cohens_d": -0.333,
+        "sig_better_than_zs_and_naive": true
+      },
+      "13": {
+        "lora_WIS": 0.1498,
+        "delta_vs_zs": -0.0221,
+        "ci95": [
+          -0.0337,
+          -0.0104
+        ],
+        "cohens_d": -0.206,
+        "sig_better_than_zs_and_naive": true
+      },
+      "26": {
+        "lora_WIS": 0.1075,
+        "delta_vs_zs": -0.0644,
+        "ci95": [
+          -0.0844,
+          -0.0433
+        ],
+        "cohens_d": -0.344,
+        "sig_better_than_zs_and_naive": true
+      },
+      "52": {
+        "lora_WIS": 0.104,
+        "delta_vs_zs": -0.0679,
+        "ci95": [
+          -0.0902,
+          -0.0455
+        ],
+        "cohens_d": -0.344,
+        "sig_better_than_zs_and_naive": true
+      }
+    },
+    "breakeven_weeks": 8
+  },
+  "JOR": {
+    "zero_shot_WIS": 0.5053,
+    "seasonal_naive_WIS": 0.3094,
+    "zs_beats_naive": false,
+    "frontier": {
+      "8": {
+        "lora_WIS": 0.5665,
+        "delta_vs_zs": 0.0611,
+        "ci95": [
+          0.0426,
+          0.0801
+        ],
+        "cohens_d": 0.342,
+        "sig_better_than_zs_and_naive": false
+      },
+      "13": {
+        "lora_WIS": 0.6396,
+        "delta_vs_zs": 0.1343,
+        "ci95": [
+          0.0991,
+          0.1701
+        ],
+        "cohens_d": 0.42,
+        "sig_better_than_zs_and_naive": false
+      },
+      "26": {
+        "lora_WIS": 0.7784,
+        "delta_vs_zs": 0.2731,
+        "ci95": [
+          0.2182,
+          0.3305
+        ],
+        "cohens_d": 0.547,
+        "sig_better_than_zs_and_naive": false
+      },
+      "52": {
+        "lora_WIS": 0.4442,
+        "delta_vs_zs": -0.0611,
+        "ci95": [
+          -0.0836,
+          -0.0391
+        ],
+        "cohens_d": -0.291,
+        "sig_better_than_zs_and_naive": false
+      }
+    },
+    "breakeven_weeks": null
+  },
+  "SAU": {
+    "zero_shot_WIS": 0.2376,
+    "seasonal_naive_WIS": 0.7182,
+    "zs_beats_naive": true,
+    "frontier": {
+      "8": {
+        "lora_WIS": 0.2846,
+        "delta_vs_zs": 0.047,
+        "ci95": [
+          0.0365,
+          0.0579
+        ],
+        "cohens_d": 0.484,
+        "sig_better_than_zs_and_naive": false
+      },
+      "13": {
+        "lora_WIS": 0.5218,
+        "delta_vs_zs": 0.2842,
+        "ci95": [
+          0.2493,
+          0.3149
+        ],
+        "cohens_d": 0.903,
+        "sig_better_than_zs_and_naive": false
+      },
+      "26": {
+        "lora_WIS": 0.5315,
+        "delta_vs_zs": 0.2939,
+        "ci95": [
+          0.2678,
+          0.3206
+        ],
+        "cohens_d": 1.212,
+        "sig_better_than_zs_and_naive": false
+      },
+      "52": {
+        "lora_WIS": 0.2378,
+        "delta_vs_zs": 0.0003,
+        "ci95": [
+          -0.0209,
+          0.0212
+        ],
+        "cohens_d": 0.001,
+        "sig_better_than_zs_and_naive": false
+      }
+    },
+    "breakeven_weeks": null
+  },
+  "SYR": {
+    "zero_shot_WIS": 0.0281,
+    "seasonal_naive_WIS": 0.6805,
+    "zs_beats_naive": true,
+    "frontier": {
+      "8": {
+        "lora_WIS": 0.021,
+        "delta_vs_zs": -0.0071,
+        "ci95": [
+          -0.0083,
+          -0.0059
+        ],
+        "cohens_d": -0.637,
+        "sig_better_than_zs_and_naive": true
+      },
+      "13": {
+        "lora_WIS": 0.0208,
+        "delta_vs_zs": -0.0073,
+        "ci95": [
+          -0.0085,
+          -0.0061
+        ],
+        "cohens_d": -0.654,
+        "sig_better_than_zs_and_naive": true
+      },
+      "26": {
+        "lora_WIS": 0.0408,
+        "delta_vs_zs": 0.0128,
+        "ci95": [
+          0.0094,
+          0.0161
+        ],
+        "cohens_d": 0.411,
+        "sig_better_than_zs_and_naive": false
+      },
+      "52": {
+        "lora_WIS": 0.1058,
+        "delta_vs_zs": 0.0777,
+        "ci95": [
+          0.0608,
+          0.0951
+        ],
+        "cohens_d": 0.492,
+        "sig_better_than_zs_and_naive": false
+      }
+    },
+    "breakeven_weeks": 8
+  }
+}
